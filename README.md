@@ -1,5 +1,11 @@
-## Hi there 👋
+Hola, soy Thiago!!
 
+Estudiante de Tecnicatura en Programación
+Enfocado en desarrollo web + backend
+📍 Argentina
+
+-Estoy trabajando en el desarollo de IA
+-Estoy aprendiendo diversos lenguajes y formas de optimizar procesos
 <!--
 **Titit-code/Titit-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
